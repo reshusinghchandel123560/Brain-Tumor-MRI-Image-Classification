@@ -1,0 +1,10 @@
+# For running the notebook on your own computer (Colab already has all of these).
+# Use "tensorflow" instead of "tensorflow-cpu" in requirements.txt if you have a local NVIDIA GPU set up for it.
+-r requirements.txt
+scikit-learn
+scipy
+seaborn
+matplotlib
+tqdm
+jupyterlab
+gdown

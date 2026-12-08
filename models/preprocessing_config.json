@@ -1,0 +1,26 @@
+{
+  "img_size": [
+    224,
+    224
+  ],
+  "resize_mode": "squash",
+  "color_mode": "RGB",
+  "resample": "bilinear",
+  "input_to_model": "float32 array, pixel values 0-255",
+  "scaling_inside_model": {
+    "Custom CNN": [
+      0.00392156862745098,
+      0.0
+    ],
+    "MobileNetV2": [
+      0.00784313725490196,
+      -1.0
+    ],
+    "ResNet50V2": [
+      0.00784313725490196,
+      -1.0
+    ],
+    "EfficientNetB0": null
+  },
+  "class_names_file": "class_names.json"
+}

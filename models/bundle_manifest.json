@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-12-08 15:25:52Z",
+  "versions": {
+    "python": "3.11.9",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0"
+  },
+  "best_model": "Custom CNN",
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "no_tumor",
+    "pituitary"
+  ],
+  "suggested_requirements": [
+    "tensorflow-cpu==2.22.0",
+    "numpy==2.4.6",
+    "pillow==13.0.0"
+  ],
+  "files": {
+    "best_model.keras": {
+      "bytes": 15056821,
+      "sha256": "f81d30e14663c45587b6aa93f82d66b8848e7a4dc406f98f677205f73fcd1856"
+    },
+    "best_model_info.json": {
+      "bytes": 2083,
+      "sha256": "8ac826a192b9b5ef8f8e95aca6d8e0fb26a8604e5b324c4f9724cbf34db839ce"
+    },
+    "class_names.json": {
+      "bytes": 49,
+      "sha256": "c2ee2225f5245442929e0e76c431a86ad27eb79201b0b73ce320ce84951780fd"
+    },
+    "custom_cnn.keras": {
+      "bytes": 15056821,
+      "sha256": "9ff68d1699d8af490e5d3548abe2d056cc832a3ea240e7d187f48c81f939d469"
+    },
+    "preprocessing_config.json": {
+      "bytes": 495,
+      "sha256": "4676ea218994c18bd5be9eda153fad949ef37bf013a3f4299b888c18e9dd83dc"
+    }
+  }
+}

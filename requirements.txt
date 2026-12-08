@@ -1,0 +1,9 @@
+
+# Streamlit application runtime
+streamlit==1.68.0
+
+# Model loading and inference
+tensorflow-cpu==2.22.0
+numpy==2.4.6
+pandas
+Pillow==13.0.0

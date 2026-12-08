@@ -1,0 +1,91 @@
+{
+  "best_model": "Custom CNN",
+  "model_file": "best_model.keras",
+  "selection_reason": "Custom CNN: macro F1 0.7855 (best 0.7855, tolerance 0.01); tumor detection recall 0.9490; 41.06 ms/image",
+  "classes": [
+    "glioma",
+    "meningioma",
+    "no_tumor",
+    "pituitary"
+  ],
+  "class_to_index": {
+    "glioma": 0,
+    "meningioma": 1,
+    "no_tumor": 2,
+    "pituitary": 3
+  },
+  "no_tumor_class": "no_tumor",
+  "img_size": [
+    224,
+    224
+  ],
+  "resize_mode": "squash",
+  "preprocessing": {
+    "img_size": [
+      224,
+      224
+    ],
+    "resize_mode": "squash",
+    "color_mode": "RGB",
+    "resample": "bilinear",
+    "input_to_model": "float32 array, pixel values 0-255",
+    "scaling_inside_model": {
+      "Custom CNN": [
+        0.00392156862745098,
+        0.0
+      ],
+      "MobileNetV2": [
+        0.00784313725490196,
+        -1.0
+      ],
+      "ResNet50V2": [
+        0.00784313725490196,
+        -1.0
+      ],
+      "EfficientNetB0": null
+    },
+    "class_names_file": "class_names.json"
+  },
+  "input_shape": [
+    null,
+    224,
+    224,
+    3
+  ],
+  "output": "softmax probabilities, one per class, in the order of 'classes'",
+  "validation_metrics": {
+    "accuracy": 0.8171,
+    "precision_macro": 0.8237,
+    "recall_macro": 0.7955,
+    "f1_macro": 0.7855,
+    "roc_auc": 0.9729,
+    "tumor_detection_recall": 0.949,
+    "false_alarm_rate": 0.12,
+    "min_tumor_class_recall": 0.3889
+  },
+  "test_metrics": {
+    "accuracy": 0.7927,
+    "precision_macro": 0.7976,
+    "recall_macro": 0.7902,
+    "f1_macro": 0.7725,
+    "roc_auc": 0.9661,
+    "tumor_detection_recall": 0.9391,
+    "false_alarm_rate": 0.1429,
+    "min_tumor_class_recall": 0.3968
+  },
+  "training": {
+    "epochs_run": 19,
+    "best_epoch": 14,
+    "train_seconds": 5952.830179929733,
+    "batch_size": 16,
+    "params": 1241956
+  },
+  "images_per_split": {
+    "train": 1392,
+    "val": 246,
+    "test": 246
+  },
+  "seed": 42,
+  "quick_run": false,
+  "created_utc": "2026-12-08 15:25:38Z"
+}

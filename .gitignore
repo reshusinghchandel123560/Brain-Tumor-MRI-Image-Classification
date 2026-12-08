@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw dataset (download separately)
+data/
+
+# Temporary and intermediate outputs
+_backup/
+outputs/
+outputs_smoke/
+*_smoke/
+checkpoints/
+
+# Intermediate model checkpoints
+models/*_best.h5
+models/*_head.h5
+models/*_ft.h5
+models/*_best.keras
+models/*_head.keras
+models/*_ft.keras
+
+# Keep the final model bundle in models/
+# best_model.keras and its metadata remain tracked
